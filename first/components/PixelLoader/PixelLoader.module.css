@@ -1,0 +1,32 @@
+.loader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+  }
+  
+  /* the page can't be clicked until the wipe starts */
+  .loader[data-leaving='false'] {
+    pointer-events: auto;
+  }
+  
+  .canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    image-rendering: pixelated;
+  }
+
+  .icon {
+    position: absolute;
+    z-index: 1;
+    display: block;
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .loader[data-leaving='true'] {
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+  }

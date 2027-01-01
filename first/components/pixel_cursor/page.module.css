@@ -1,0 +1,73 @@
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  background-color: #121212;
+
+  /* one place to control the colors */
+  --block-color: #ededed;
+  --icon-color: #121212;
+}
+
+.container .grid {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  position: absolute;
+}
+
+.container .body {
+  font-size: 6vw;
+  text-align: center;
+  font-weight: 700;
+  width: 70%;
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+  text-transform: uppercase;
+  mix-blend-mode: difference;
+  color: white;
+}
+
+.grid .column {
+  width: 5vw;
+}
+
+/* each pixel block */
+.block {
+  width: 100%;
+  height: 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+}
+
+.block.active {
+  background-color: var(--block-color);
+}
+
+/* icon inside the block: hidden until the block is active */
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60%;
+  height: 60%;
+  color: var(--icon-color); /* all pixel icons use currentColor */
+  opacity: 0;
+  pointer-events: none;
+}
+
+.block.active .icon {
+  opacity: 1;
+}
+
+.icon svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor; /* simple-icons SVGs have no fill, so make them use --icon-color */
+}

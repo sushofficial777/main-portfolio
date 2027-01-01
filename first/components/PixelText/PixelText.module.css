@@ -1,0 +1,44 @@
+.wrap {
+    position: relative;
+    display: inline-block;
+    line-height: 1.1;
+  }
+  
+  /* hidden copies used to find the widest word */
+  .measure {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+  
+  .measure > span {
+    display: block;
+    width: max-content;
+  }
+  
+  .box {
+    position: relative;
+    display: inline-block;
+    white-space: nowrap;
+    vertical-align: baseline; /* sits on the same line as the text around it */
+  }
+  
+  /* keep the real string for screen readers, hide the smooth glyphs */
+  .live {
+    color: transparent;
+  }
+  
+  /* text AND the pixel sweep are both drawn here; set --pixel-color to tint the sweep */
+  .canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    image-rendering: pixelated;
+  }

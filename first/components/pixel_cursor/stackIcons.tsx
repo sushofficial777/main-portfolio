@@ -1,0 +1,93 @@
+import {
+    // languages
+    siJavascript,
+    siTypescript,
+    siDart,
+    siHtml5,
+    siCss,
+    siSass,
+    // frontend
+    siReact,
+    siNextdotjs,
+    siRedux,
+    siReactquery,
+    siTailwindcss,
+    siFramer,
+    siThreedotjs,
+    siGsap,
+    siVite,
+    // mobile
+    siFlutter,
+    // backend
+    siNodedotjs,
+    siExpress,
+    siGraphql,
+    siSocketdotio,
+    siPrisma,
+    siZod,
+    // databases
+    siMongodb,
+    siPostgresql,
+    siMysql,
+    siRedis,
+    siFirebase,
+    siSupabase,
+    // tools & deploy
+    siGit,
+    siGithub,
+    siDocker,
+    siVercel,
+    siNpm,
+    siPostman,
+    siJest,
+    siFigma,
+    siLinux,
+    siStripe,
+  } from 'simple-icons'
+  
+  // The full objects (title, hex brand color, svg, path...)
+  export const stack = [
+    siJavascript,
+    siTypescript,
+    siDart,
+    siHtml5,
+    siCss,
+    siSass,
+    siReact,
+    siNextdotjs,
+    siRedux,
+    siReactquery,
+    siTailwindcss,
+    // siFramer,
+    siThreedotjs,
+    siGsap,
+    siVite,
+    siFlutter,
+    siNodedotjs,
+    siExpress,
+    siGraphql,
+    siSocketdotio,
+    siPrisma,
+    siZod,
+    siMongodb,
+    siPostgresql,
+    siMysql,
+    siRedis,
+    siFirebase,
+    // siSupabase,
+    siGit,
+    siGithub,
+    siDocker,
+    siVercel,
+    siNpm,
+    siPostman,
+    // siJest,
+    siFigma,
+    siLinux,
+    siStripe,
+  ]
+  
+  // Just the SVG strings → pass this to <PixelCursor icons={stackIcons} />
+  export const stackIcons: string[] = stack.map((icon) => icon.svg)
+  
+  export default stackIcons
